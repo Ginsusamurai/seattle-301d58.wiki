@@ -15,5 +15,7 @@ Creating an upstream connection to the initial fork
 this is mostly a series of preferences but not hard/fast rules
 
 ## responsive design
+the below css snippets will make a site responsive
 `<meta name="viewport" content="width=device-width, initial-scale=1">`
+
 `@media only screen and (max-width:500px){ <css rules here> }`
