@@ -1,6 +1,6 @@
 # Reading 03
 
-## [Learn Handlebars.js in 10 Minutes tutorial}(https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes)
+## [Learn Handlebars.js in 10 Minutes tutorial](https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes)
 
 * semantic templates easily
 * loads from a CDN
