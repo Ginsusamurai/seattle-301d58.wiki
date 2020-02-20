@@ -14,3 +14,8 @@
 * consistent use of constants and returning back new values/arays preents over-writing and maintains immutable data
 
 ## [Refactoring JavaScript for Performance and Readability](https://dev.to/healeycodes/refactoring-javascript-for-performance-and-readability-with-examples-1hec)
+
+* `hash` map a key to a location in the hash table
+* `tbl.set(key, val)`
+* early function returns to see if a bad state (no user) to reduce wasted time
+* set vars during loops or while other tasks are performed to make code self documenting (avoiding thing.object.way[0].item
