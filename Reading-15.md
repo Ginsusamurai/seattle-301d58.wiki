@@ -9,4 +9,12 @@ Read
 
 
 ### [Employee breakdown of key technology companies](https://informationisbeautiful.net/visualizations/diversity-in-tech/)
+
+
 ### [Why diversity matters to your tech company](https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/)
+
+* diverse teams are smarter and more creative by having different viewpoints
+* female/minority leadership can positively improve company evaluation significantly
+* by attracting diverse candidates, companies can find "the best idea" that is available
+* iOS was so right-hand dominant in design that videos were uploaded upside down for left-handed users.
+* by not including all communities of the world when developing new products, we are losing out on ways to design or engage for those communities
